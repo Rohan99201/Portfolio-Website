@@ -29,74 +29,93 @@ import { motion } from "framer-motion";
 
 const aboutStats = [
   { label: "Years of experience", value: "3+" },
-  { label: "Technologies mastered", value: "5+" },
-  { label: "Companies worked with", value: "15+" },
+  { label: "Technologies mastered", value: "9+" },
+  { label: "Projects worked on", value: "20+" },
 ];
 
-const projects = [
-  {
-    title: "Unqueue",
-    description: "E-commerce platform for selling digital products",
-    image: "/assets/unqueue.webm",
-    href: "https://unqueue.shop/",
-  },
-  {
-    title: "InfiniteVPS",
-    description: "High performance VPS hosting solution",
-    image: "/assets/infinitevps.webm",
-    href: "#",
-  },
+const Projects = [
   {
     title: "TranslateBot",
-    description: "Powerful Multilingual Translation Bot for Discord",
-    image: "/assets/translate_bot.webm",
-    href: "https://translatebot.app/",
+    description: "Testing Website to Perform Analytics Implmentation",
+    image: "/assets/SinglePage.webm",
+    href: "https://singlepage.shop/",
   },
   {
     title: "Wrona",
-    description: "Robotics-focused technology company",
-    image: "/assets/wrona.jpeg",
-    href: "https://www.wrona.com/",
+    description: "Ecommerce Website to View, Buy Products",
+    image: "/assets/ecommstore.webm",
+    href: "https://ecommerce-front-mu.vercel.app/",
+  },
+  {
+    title: "Unqueue",
+    description: "Typing Game to Improve Accuracy",
+    image: "/assets/Typinggame.jpeg",
+    href: "https://rohan99201.github.io/TYPING-GAME/",
+  },
+  {
+    title: "InfiniteVPS",
+    description: "Tool to Audit GA4 Property",
+    image: "/assets/ga4audit.png",
+    href: "https://ga4-audit-frontend.vercel.app/",
   },
   {
     title: "This website",
-    description: "My personal website",
-    image: "/assets/portfolio.webm",
-    href: "https://github.com/wendoj/portfolio",
+    description: "My Github Account",
+    image: "/assets/rohanweb.webm",
+    href: "https://github.com/Rohan99201",
   },
 ];
 
-const services = [
+const skills = [
   {
-    service: "Frontend Development",
+    service: "Google Analytics 4",
     description:
-      "Creating stellar user interfaces and web experiences using the latest technologies.",
+      "Implemented advanced analytics using Google Analytics 4 for user behavior and event tracking.",
     icon: Code2,
   },
   {
-    service: "UX Design",
+    service: "Google Tag Manager",
     description:
-      "Building intuitive, user-centric designs that drive engagement and conversion.",
+      "Managed scalable tag implementations and event tracking via Google Tag Manager.",
     icon: Frame,
   },
   {
-    service: "SEO Optimization",
+    service: "Tealium IQ",
     description:
-      "Enhancing your website's visibility in search engines for increased organic traffic.",
+      "Deployed client-side and server-side tags using Tealium iQ for robust data orchestration.",
     icon: SearchCheck,
   },
   {
-    service: "Responsive Design",
+    service: "Looker Studio",
     description:
-      "Designing websites that look and perform equally well on all devices and screen sizes.",
+      "Built insightful dashboards and visualizations in Looker for data-driven decisions.",
     icon: MonitorSmartphone,
   },
   {
-    service: "Backend Development",
+    service: "Power BI",
     description:
-      "Developing robust, scalable server-side logic for a wide range of web applications.",
+      "Created interactive business reports in Power BI for performance analysis.",
     icon: Eye,
   },
+  {
+    service: "BigQuery",
+    description:
+      "Adept at writing complex SQL queries and analyzing large datasets in real time using Google BigQuery.",
+    icon: MonitorSmartphone,
+  },
+  {
+    service: "Server Side GTM",
+    description:
+      "Implemented privacy-first, server-side tagging infrastructures with Server-side Google Tag Manager.",
+    icon: Eye,
+  },
+  {
+    service: "App Analytics",
+    description:
+      "Specialized in mobile app analytics setup and event tracking using Firebase and GA4 integration.",
+    icon: Eye,
+  },
+  
 ];
 
 export default function Home() {
@@ -179,7 +198,7 @@ export default function Home() {
 
         {/* Intro */}
         <section
-          id="home"
+          id="Home"
           data-scroll-section
           className="mt-40 flex w-full flex-col items-center xl:mt-0 xl:min-h-screen xl:flex-row xl:justify-between"
         >
@@ -190,9 +209,12 @@ export default function Home() {
               data-scroll-speed=".09"
               className="flex flex-row items-center space-x-1.5"
             >
-              <span className={styles.pill}>next.js</span>
-              <span className={styles.pill}>tailwindcss</span>
-              <span className={styles.pill}>typescript</span>
+              <span className={styles.pill}>GA4</span>
+              <span className={styles.pill}>GTM</span>
+              <span className={styles.pill}>Tealium</span>
+              <span className={styles.pill}>Power BI</span>
+              <span className={styles.pill}>Looker</span>
+              <span className={styles.pill}>Big Query</span>
             </div>
             <div>
               <h1
@@ -206,7 +228,7 @@ export default function Home() {
                   <br />
                 </span>
                 <span className="clash-grotesk text-gradient text-6xl 2xl:text-8xl">
-                  WendoJ.
+                  Rohan Choubey.
                 </span>
               </h1>
               <p
@@ -215,7 +237,7 @@ export default function Home() {
                 data-scroll-speed=".06"
                 className="mt-1 max-w-lg tracking-tight text-muted-foreground 2xl:text-xl"
               >
-                An experienced full-stack website developer with a passion for
+                An experienced Analytics Engineer with a passion for
                 crafting unique digital experiences.
               </p>
             </div>
@@ -225,7 +247,7 @@ export default function Home() {
               data-scroll-speed=".06"
               className="flex flex-row items-center space-x-1.5 pt-6"
             >
-              <Link href="mailto:wendoj@proton.me" passHref>
+              <Link href="mailto:rohanchoubey04@gmail.com" passHref>
                 <Button>
                   Get in touch <ChevronRight className="ml-1 h-4 w-4" />
                 </Button>
@@ -269,19 +291,15 @@ export default function Home() {
             className="my-14 flex max-w-6xl flex-col justify-start space-y-10"
           >
             <h2 className="py-16  pb-2 text-3xl font-light leading-normal tracking-tighter text-foreground xl:text-[40px]">
-              I&apos;m an experienced full-stack developer proficient in{" "}
+              I&apos;m an experienced Analytics Engineer proficient in{" "}
               <Link
                 href="https://create.t3.gg/"
                 target="_blank"
                 className="underline"
               >
-                TypeScript, Tailwind, and Next.js
+                GA4, GTM, sGTM, Power BI, Looker, DBT, BigQuery
               </Link>{" "}
-              since 2021. My experience spans from startups to mid-sized
-              companies, where I&apos;ve been instrumental in the entire product
-              design process; from ideation and wireframing, through
-              prototyping, to the delivery of the final product, all while
-              efficiently collaborating with cross-functional teams.
+              As a certified Web Analyst with hands-on experience in above mentioned tools. I turn complex data into actionable insights that drive digital growth and optimize online performance. My work in the eCommerce sector has empowered businesses to enhance their conversion rates, user experience, and ROI through precise analytics implementations.
             </h2>
             <div className="grid grid-cols-2 gap-8 xl:grid-cols-3">
               {aboutStats.map((stat) => (
@@ -302,7 +320,7 @@ export default function Home() {
         </section>
 
         {/* Projects */}
-        <section id="projects" data-scroll-section>
+        <section id="Projects" data-scroll-section>
           {/* Gradient */}
           <div className="relative isolate -z-10">
             <div
@@ -326,15 +344,14 @@ export default function Home() {
               Streamlined digital experiences.
             </h2>
             <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
-              I&apos;ve worked on a variety of projects, from small websites to
-              large-scale web applications. Here are some of my favorites:
+              I&apos;ve worked on a variety of Automation, and build small web applications. Here are some of my favorites:
             </p>
 
             {/* Carousel */}
             <div className="mt-14">
               <Carousel setApi={setCarouselApi} className="w-full">
                 <CarouselContent>
-                  {projects.map((project) => (
+                  {Projects.map((project) => (
                     <CarouselItem key={project.title} className="md:basis-1/2">
                       <Card id="tilt">
                         <CardHeader className="p-0">
@@ -375,14 +392,14 @@ export default function Home() {
                 <span className="font-semibold">
                   {current} / {count}
                 </span>{" "}
-                projects
+                Projects
               </div>
             </div>
           </div>
         </section>
 
-        {/* Services */}
-        <section id="services" data-scroll-section>
+        {/* skills */}
+        <section id="skills" data-scroll-section>
           <div
             data-scroll
             data-scroll-speed=".4"
@@ -408,11 +425,11 @@ export default function Home() {
                   </span>
                 </h2>
                 <p className="mt-2 tracking-tighter text-secondary-foreground">
-                  Here are some of the services I offer. If you have any
+                  Here are some of the Skills I offer. If you have any
                   questions, feel free to reach out.
                 </p>
               </div>
-              {services.map((service) => (
+              {skills.map((service) => (
                 <div
                   key={service.service}
                   className="flex flex-col items-start rounded-md bg-white/5 p-14 shadow-md backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white/10 hover:shadow-md"
@@ -431,26 +448,50 @@ export default function Home() {
         </section>
 
         {/* Contact */}
-        <section id="contact" data-scroll-section className="my-64">
-          <div
-            data-scroll
-            data-scroll-speed=".4"
-            data-scroll-position="top"
-            className="flex flex-col items-center justify-center rounded-lg bg-gradient-to-br from-primary/[6.5%] to-white/5 px-8 py-16 text-center xl:py-24"
-          >
-            <h2 className="text-4xl font-medium tracking-tighter xl:text-6xl">
-              Let&apos;s work{" "}
-              <span className="text-gradient clash-grotesk">together.</span>
-            </h2>
-            <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
-              I&apos;m currently available for freelance work and open to
-              discussing new projects.
-            </p>
-            <Link href="mailto:wendoj@proton.me" passHref>
-              <Button className="mt-6">Get in touch</Button>
-            </Link>
-          </div>
-        </section>
+        <section id="experience" data-scroll-section className="my-64">
+  <h2 className="mb-10 text-center text-4xl font-bold tracking-tight text-white xl:text-5xl">
+    Work <span className="text-gradient clash-grotesk">Experience</span>
+  </h2>
+
+  <div
+    data-scroll
+    data-scroll-speed=".4"
+    data-scroll-position="top"
+    className="flex flex-col items-center justify-center rounded-lg bg-gradient-to-br from-primary/[6.5%] to-white/5 px-8 py-16 text-center xl:py-24"
+  >
+    {/* Experience 1: Brainlabs */}
+    <div className="max-w-2xl">
+      <h3 className="text-2xl font-semibold text-white">Brainlabs Digital</h3>
+      <p className="mt-1 text-lg">Consultant – Analytics Implementation</p>
+      <p className="mt-1 text-sm text-muted-foreground">Oct 2024 - Present</p>
+      <p className="mt-1 text-sm text-muted-foreground">
+        Spearheaded analytics implementation across enterprise websites using GA4, GTM, and Tealium, with data visualization in Looker and Power BI.
+      </p>
+    </div>
+
+    {/* Divider */}
+    <div className="my-10 h-px w-3/4 bg-white/30"></div>
+
+    {/* Experience 2: LS Digital */}
+    <div className="max-w-2xl">
+      <h3 className="text-2xl font-semibold text-white">LS Digital</h3>
+      <p className="mt-1 text-lg">Associate</p>
+      <p className="mt-1 text-sm text-muted-foreground">June 2022 – Oct 2024</p>
+      <p className="mt-1 text-sm text-muted-foreground">
+        Worked on marketing analytics projects, assisting in GA4 migrations, GTM tagging, and data QA for multiple client websites and apps.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
       </div>
     </Container>
   );

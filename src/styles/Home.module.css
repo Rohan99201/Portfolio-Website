@@ -18,7 +18,7 @@
     @apply opacity-0 transition duration-300;
 }
 
-/* projects */
+/* Projects */
 .project-card {
     @apply p-14 bg-white/[1%] rounded-md;
 }
