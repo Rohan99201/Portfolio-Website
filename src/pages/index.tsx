@@ -98,6 +98,12 @@ const skills = [
     icon: Eye,
   },
   {
+    service: "App Analytics",
+    description:
+      "Specialized in mobile app analytics setup and event tracking using Firebase and Google Analytics 4 integration.",
+    icon: Eye,
+  },
+  {
     service: "BigQuery",
     description:
       "Adept at writing complex SQL queries and analyzing large datasets in real time using Google BigQuery.",
@@ -109,13 +115,6 @@ const skills = [
       "Implemented privacy-first, server-side tagging infrastructures with Server-side Google Tag Manager.",
     icon: Eye,
   },
-  {
-    service: "App Analytics",
-    description:
-      "Specialized in mobile app analytics setup and event tracking using Firebase and GA4 integration.",
-    icon: Eye,
-  },
-  
 ];
 
 export default function Home() {

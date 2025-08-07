@@ -84,8 +84,8 @@ export default function Container(props: ContainerProps) {
   const router = useRouter();
   const meta = {
     title: "rohan",
-    description: `Full-stack website developer and TypeScript enthusiast.`,
-    image: "/assets/logo.webp",
+    description: `Analytics Engineer.`,
+    image: "/public/assets/logo.webp",
     type: "website",
     ...customMeta,
   };
