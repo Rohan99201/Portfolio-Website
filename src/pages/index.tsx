@@ -94,25 +94,25 @@ const skills = [
   {
     service: "Tealium iQ",
     description:
-      "Client-side and server-side tag deployments using Tealium iQ and EventStream for robust data orchestration across enterprise clients.",
+      "Managed Multiple Migration Projects for Client-side and server-side tag deployments using Tealium iQ and EventStream for robust data orchestration across enterprise clients.",
     icon: Frame,
   },
   {
     service: "Firebase Analytics",
     description:
-      "Mobile app analytics setup, iOS and Android event tracking, Firebase audience regex patterns, and GA4 + Firebase integration for app properties.",
+      "Mobile app analytics setup, iOS and Android event tracking and documentation, Firebase audience regex patterns, and GA4 + Firebase integration for app properties and validation.",
     icon: Eye,
   },
   {
     service: "Paid Media Tracking",
     description:
-      "Conversion tracking and pixel implementation for Google Ads, Meta Ads (CAPI), TikTok Ads, LinkedIn Floodlight — accurate attribution across all media vendors.",
+      "Conversion tracking and pixel implementation for Google Ads, Meta Ads (CAPI), TikTok Ads, LinkedIn CAPI, Floodlight — accurate attribution across all media vendors.",
     icon: Code2,
   },
   {
     service: "Looker Studio & Power BI",
     description:
-      "Interactive dashboards and data visualizations in Looker Studio and Power BI for performance analysis and stakeholder reporting.",
+      "Have Created Multiple Interactive dashboards and data visualizations in Looker Studio and Power BI for performance analysis and stakeholder reporting.",
     icon: MonitorSmartphone,
   },
   {
@@ -482,7 +482,7 @@ export default function Home() {
                   <span className="text-sm text-muted-foreground">Oct 2024 – Present · Bangalore, India</span>
                 </div>
                 <ul className="mt-4 space-y-2 text-sm tracking-tight text-muted-foreground">
-                  <li>• Architected and deployed Server-Side GTM for a major US Wellness client, achieving <strong className="text-foreground">37% Overall ROI uplift</strong> for Generic campaigns and <strong className="text-foreground">22% ROI uplift</strong> for Accommodation campaigns (Dec 2025 – Feb 2026); rolled out across all US accounts.</li>
+                  <li>• Architected and deployed Server-Side GTM for a major US Wellness client, achieving <strong className="text-foreground">37% Overall ROI uplift</strong> for Generic campaigns and <strong className="text-foreground">22% ROI uplift</strong> for Accommodation campaigns; rolled out across all US accounts.</li>
                   <li>• Implemented Soteria value-based bidding via sGTM + Firestore, enabling real-time SKU-level profit signals to Google Ads; drove <strong className="text-foreground">4% and 14% DDA booking revenue uplift</strong> for Generics and Accommodation respectively.</li>
                   <li>• Delivered end-to-end GA4 and sGTM implementations for AU and NAMER clients including Risepoint, Timex, Carewell, and Bozzuto.</li>
                   <li>• Built GA4, GTM, and BigQuery automation scripts and quick-query guides.</li>
