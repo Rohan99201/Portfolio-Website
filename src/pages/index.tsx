@@ -28,39 +28,39 @@ import VanillaTilt from "vanilla-tilt";
 import { motion } from "framer-motion";
 
 const aboutStats = [
-  { label: "Years of experience", value: "3+" },
-  { label: "Technologies mastered", value: "9+" },
+  { label: "Years of experience", value: "4+" },
+  { label: "Technologies mastered", value: "15+" },
   { label: "Projects worked on", value: "20+" },
 ];
 
 const Projects = [
   {
-    title: "TranslateBot",
-    description: "Testing Website to Perform Analytics Implmentation",
+    title: "sGTM Soteria VBB",
+    description: "Server-Side GTM + Firestore integration for real-time SKU-level profit signals to Google Ads — drove 37% Overall ROI uplift for a major US Wellness client.",
     image: "/assets/SinglePage.webm",
-    href: "https://singlepage.shop/",
+    href: "https://github.com/Rohan99201",
   },
   {
-    title: "Wrona",
-    description: "Ecommerce Website to View, Buy Products",
+    title: "Ecommerce Store",
+    description: "Ecommerce Website to View, Buy Products — with GA4 Enhanced Ecommerce tracking implementation.",
     image: "/assets/ecommstore.webm",
     href: "https://ecommerce-front-mu.vercel.app/",
   },
   {
-    title: "Unqueue",
-    description: "Typing Game to Improve Accuracy",
+    title: "GTM REST API Agent",
+    description: "Local AI Agent for GTM using Node.js, GTM REST API, and Anthropic SDK with OAuth2 auth, automatic pagination, and chat UI.",
     image: "/assets/Typinggame.jpeg",
-    href: "https://rohan99201.github.io/TYPING-GAME/",
+    href: "https://github.com/Rohan99201",
   },
   {
-    title: "InfiniteVPS",
-    description: "Tool to Audit GA4 Property",
+    title: "GA4 Audit Tool",
+    description: "Tool to audit GA4 properties — validates tags, events, and dataLayer implementation.",
     image: "/assets/ga4audit.png",
     href: "https://ga4-audit-frontend.vercel.app/",
   },
   {
-    title: "This website",
-    description: "My Github Account",
+    title: "DataLayer Scraper",
+    description: "Python/Selenium/Flask audit tool with Google Slides API export, real-time WebSocket event streaming, and deep Shopify tracking.",
     image: "/assets/rohanweb.webm",
     href: "https://github.com/Rohan99201",
   },
@@ -70,49 +70,55 @@ const skills = [
   {
     service: "Google Analytics 4",
     description:
-      "Implemented advanced analytics using Google Analytics 4 for user behavior and event tracking.",
+      "Advanced GA4 implementations including Enhanced Ecommerce, custom events, Firebase integration, DebugView validation, and GA4 Explorations for funnel & cohort analysis.",
     icon: Code2,
   },
   {
     service: "Google Tag Manager",
     description:
-      "Managed scalable tag implementations and event tracking via Google Tag Manager.",
+      "End-to-end GTM container management — tags, triggers, variables, dataLayer design & validation, pixel debugging, and Tracking Solution Documents (TSDs).",
     icon: Frame,
   },
   {
-    service: "Tealium IQ",
+    service: "Server-Side GTM",
     description:
-      "Deployed client-side and server-side tags using Tealium iQ for robust data orchestration.",
+      "Privacy-first sGTM architectures with Consent Mode v2, Meta CAPI, Floodlight, and Soteria VBB — delivered 37% Overall ROI uplift for a major US Wellness client.",
     icon: SearchCheck,
   },
   {
-    service: "Looker Studio",
+    service: "BigQuery & SQL",
     description:
-      "Built insightful dashboards and visualizations in Looker for data-driven decisions.",
+      "Complex GoogleSQL pipelines against GA4 export data, session-level analysis, event-level user journey reconstruction, and quick-query automation guides.",
     icon: MonitorSmartphone,
   },
   {
-    service: "Power BI",
+    service: "Tealium iQ",
     description:
-      "Created interactive business reports in Power BI for performance analysis.",
+      "Client-side and server-side tag deployments using Tealium iQ and EventStream for robust data orchestration across enterprise clients.",
+    icon: Frame,
+  },
+  {
+    service: "Firebase Analytics",
+    description:
+      "Mobile app analytics setup, iOS and Android event tracking, Firebase audience regex patterns, and GA4 + Firebase integration for app properties.",
     icon: Eye,
   },
   {
-    service: "App Analytics",
+    service: "Paid Media Tracking",
     description:
-      "Specialized in mobile app analytics setup and event tracking using Firebase and Google Analytics 4 integration.",
-    icon: Eye,
+      "Conversion tracking and pixel implementation for Google Ads, Meta Ads (CAPI), TikTok Ads, LinkedIn Floodlight — accurate attribution across all media vendors.",
+    icon: Code2,
   },
   {
-    service: "BigQuery",
+    service: "Looker Studio & Power BI",
     description:
-      "Adept at writing complex SQL queries and analyzing large datasets in real time using Google BigQuery.",
+      "Interactive dashboards and data visualizations in Looker Studio and Power BI for performance analysis and stakeholder reporting.",
     icon: MonitorSmartphone,
   },
   {
-    service: "Server Side GTM",
+    service: "Python & Automation",
     description:
-      "Implemented privacy-first, server-side tagging infrastructures with Server-side Google Tag Manager.",
+      "Analytics automation with Python (Pandas, NumPy, Matplotlib), Google Apps Script, Node.js GTM API agents, and Selenium/Flask scraping tools.",
     icon: Eye,
   },
 ];
@@ -210,10 +216,10 @@ export default function Home() {
             >
               <span className={styles.pill}>GA4</span>
               <span className={styles.pill}>GTM</span>
+              <span className={styles.pill}>sGTM</span>
               <span className={styles.pill}>Tealium</span>
-              <span className={styles.pill}>Power BI</span>
-              <span className={styles.pill}>Looker</span>
-              <span className={styles.pill}>Big Query</span>
+              <span className={styles.pill}>BigQuery</span>
+              <span className={styles.pill}>Firebase</span>
             </div>
             <div>
               <h1
@@ -236,8 +242,7 @@ export default function Home() {
                 data-scroll-speed=".06"
                 className="mt-1 max-w-lg tracking-tight text-muted-foreground 2xl:text-xl"
               >
-                An experienced Analytics Engineer with a passion for
-                crafting unique digital experiences.
+                Digital Analytics Consultant with 4 years of experience in GA4, GTM, sGTM, Firebase &amp; ecommerce tracking. Delivering measurable ROI through data-driven implementations.
               </p>
             </div>
             <span
@@ -290,15 +295,16 @@ export default function Home() {
             className="my-14 flex max-w-6xl flex-col justify-start space-y-10"
           >
             <h2 className="py-16  pb-2 text-3xl font-light leading-normal tracking-tighter text-foreground xl:text-[40px]">
-              I&apos;m an experienced Analytics Engineer proficient in{" "}
+              I&apos;m a <strong>Digital Analytics Consultant</strong> with 4 years of hands-on experience in{" "}
               <Link
-                href="https://create.t3.gg/"
+                href="https://marketingplatform.google.com/about/analytics/"
                 target="_blank"
                 className="underline"
               >
-                GA4, GTM, sGTM, Power BI, Looker, DBT, BigQuery
-              </Link>{" "}
-              As a certified Web Analyst with hands-on experience in above mentioned tools. I turn complex data into actionable insights that drive digital growth and optimize online performance. My work in the eCommerce sector has empowered businesses to enhance their conversion rates, user experience, and ROI through precise analytics implementations.
+                GA4, GTM, Server-Side GTM, GCP, Tealium, Firebase, and ecommerce tracking
+              </Link>
+              {". "}
+              I&apos;ve delivered a <strong>37% Overall ROI uplift</strong> and <strong>22% revenue uplift</strong> through sGTM migration for a major US Wellness client. My expertise spans end-to-end analytics implementation, dataLayer validation, value-based bidding (Soteria), paid media automation across Google Ads, Meta &amp; TikTok, and actionable reporting via Data Studio and Power BI.
             </h2>
             <div className="grid grid-cols-2 gap-8 xl:grid-cols-3">
               {aboutStats.map((stat) => (
@@ -446,42 +452,163 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Contact */}
+        {/* Work Experience */}
         <section id="experience" data-scroll-section className="my-64">
-  <h2 className="mb-10 text-center text-4xl font-bold tracking-tight text-white xl:text-5xl">
-    Work <span className="text-gradient clash-grotesk">Experience</span>
-  </h2>
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <span className="text-gradient clash-grotesk text-sm font-semibold tracking-tighter">
+              💼 Experience
+            </span>
+            <h2 className="mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
+              Work Experience.
+            </h2>
+            <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
+              4 years delivering analytics implementations across enterprise clients in the US, AU, and NAMER regions.
+            </p>
 
-  <div
-    data-scroll
-    data-scroll-speed=".4"
-    data-scroll-position="top"
-    className="flex flex-col items-center justify-center rounded-lg bg-gradient-to-br from-primary/[6.5%] to-white/5 px-8 py-16 text-center xl:py-24"
-  >
-    {/* Experience 1: Brainlabs */}
-    <div className="max-w-2xl">
-      <h3 className="text-2xl font-semibold text-white">Brainlabs Digital</h3>
-      <p className="mt-1 text-lg">Consultant – Analytics Implementation</p>
-      <p className="mt-1 text-sm text-muted-foreground">Oct 2024 - Present</p>
-      <p className="mt-1 text-sm text-muted-foreground">
-        Spearheaded analytics implementation across enterprise websites using GA4, GTM, and Tealium, with data visualization in Looker and Power BI.
-      </p>
-    </div>
+            <div className="mt-14 space-y-10">
+              {/* BrainLabs */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
+                viewport={{ once: true }}
+                className="rounded-xl bg-white/5 p-8 shadow-md backdrop-blur transition duration-300 hover:bg-white/10"
+              >
+                <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+                  <div>
+                    <h3 className="text-2xl font-semibold text-foreground">BrainLabs Digital</h3>
+                    <p className="text-lg text-primary">Consultant – Analytics Implementation</p>
+                  </div>
+                  <span className="text-sm text-muted-foreground">Oct 2024 – Present · Bangalore, India</span>
+                </div>
+                <ul className="mt-4 space-y-2 text-sm tracking-tight text-muted-foreground">
+                  <li>• Architected and deployed Server-Side GTM for a major US Wellness client, achieving <strong className="text-foreground">37% Overall ROI uplift</strong> for Generic campaigns and <strong className="text-foreground">22% ROI uplift</strong> for Accommodation campaigns (Dec 2025 – Feb 2026); rolled out across all US accounts.</li>
+                  <li>• Implemented Soteria value-based bidding via sGTM + Firestore, enabling real-time SKU-level profit signals to Google Ads; drove <strong className="text-foreground">4% and 14% DDA booking revenue uplift</strong> for Generics and Accommodation respectively.</li>
+                  <li>• Delivered end-to-end GA4 and sGTM implementations for AU and NAMER clients including Risepoint, Timex, Carewell, and Bozzuto.</li>
+                  <li>• Built GA4, GTM, and BigQuery automation scripts and quick-query guides.</li>
+                  <li>• Implemented and debugged Meta Ads (CAPI), TikTok Ads, and Google Ads conversion tracking.</li>
+                  <li>• Leveraged Elevar for Shopify to optimize server-side tracking; implemented Google Consent Mode v2 and Meta LDU for GDPR/CCPA compliance.</li>
+                  <li>• Managed complex pixel implementation for media vendors (Meta CAPI, Google Ads, TikTok, Floodlight, LinkedIn) for accurate campaign attribution.</li>
+                </ul>
+              </motion.div>
 
-    {/* Divider */}
-    <div className="my-10 h-px w-3/4 bg-white/30"></div>
+              {/* LS Digital - Associate */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                viewport={{ once: true }}
+                className="rounded-xl bg-white/5 p-8 shadow-md backdrop-blur transition duration-300 hover:bg-white/10"
+              >
+                <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+                  <div>
+                    <h3 className="text-2xl font-semibold text-foreground">LS Digital</h3>
+                    <p className="text-lg text-primary">Associate – Digital / Data Analytics</p>
+                  </div>
+                  <span className="text-sm text-muted-foreground">Feb 2023 – Oct 2024 · Navi Mumbai, India</span>
+                </div>
+                <ul className="mt-4 space-y-2 text-sm tracking-tight text-muted-foreground">
+                  <li>• Used GA4, Adobe Analytics, and BigQuery to analyze performance and deliver actionable insights across client accounts.</li>
+                  <li>• Managed GTM containers including tags, triggers, variables, and debugging workflows.</li>
+                  <li>• Managed tracking across ecommerce sites and improved attribution models.</li>
+                  <li>• <strong className="text-foreground">North Star Award recipient (Jun 2023)</strong> for exceptional project delivery and 15% profit boost.</li>
+                </ul>
+              </motion.div>
 
-    {/* Experience 2: LS Digital */}
-    <div className="max-w-2xl">
-      <h3 className="text-2xl font-semibold text-white">LS Digital</h3>
-      <p className="mt-1 text-lg">Associate</p>
-      <p className="mt-1 text-sm text-muted-foreground">June 2022 – Oct 2024</p>
-      <p className="mt-1 text-sm text-muted-foreground">
-        Worked on marketing analytics projects, assisting in GA4 migrations, GTM tagging, and data QA for multiple client websites and apps.
-      </p>
-    </div>
-  </div>
-</section>
+              {/* LS Digital - Junior */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                viewport={{ once: true }}
+                className="rounded-xl bg-white/5 p-8 shadow-md backdrop-blur transition duration-300 hover:bg-white/10"
+              >
+                <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+                  <div>
+                    <h3 className="text-2xl font-semibold text-foreground">LS Digital</h3>
+                    <p className="text-lg text-primary">Junior Associate – Digital / Data Analytics</p>
+                  </div>
+                  <span className="text-sm text-muted-foreground">Jun 2022 – Jan 2023 · Navi Mumbai, India</span>
+                </div>
+                <ul className="mt-4 space-y-2 text-sm tracking-tight text-muted-foreground">
+                  <li>• Performed QA and data validation across GA4, BigQuery, and Firebase implementations.</li>
+                  <li>• Co-developed an internal time management tool adopted across the team.</li>
+                </ul>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+
+        {/* Certifications */}
+        <section id="certifications" data-scroll-section className="my-64">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <span className="text-gradient clash-grotesk text-sm font-semibold tracking-tighter">
+              🏅 Certifications
+            </span>
+            <h2 className="mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
+              Certified &amp; Verified.
+            </h2>
+            <p className="mt-1.5 text-base tracking-tight text-muted-foreground xl:text-lg">
+              Industry-recognized certifications across analytics, tag management, and data platforms.
+            </p>
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3"
+            >
+              {[
+                { name: "Google Analytics (GA4)", issuer: "Google" },
+                { name: "Google Tag Manager", issuer: "Google" },
+                { name: "Google Data Studio", issuer: "Google" },
+                { name: "Tealium iQ Product", issuer: "Tealium" },
+                { name: "Tealium iQ EventStream", issuer: "Tealium" },
+                { name: "SQL Intermediate", issuer: "HackerRank" },
+                { name: "Power BI", issuer: "Udemy" },
+              ].map((cert) => (
+                <div
+                  key={cert.name}
+                  className="flex flex-col rounded-xl bg-white/5 p-6 shadow-md backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white/10"
+                >
+                  <span className="text-base font-semibold tracking-tight text-foreground">{cert.name}</span>
+                  <span className="mt-1 text-sm text-muted-foreground">{cert.issuer}</span>
+                </div>
+              ))}
+            </motion.div>
+          </div>
+        </section>
+
+        {/* Education */}
+        <section id="education" data-scroll-section className="my-64">
+          <div data-scroll data-scroll-speed=".4" data-scroll-position="top">
+            <span className="text-gradient clash-grotesk text-sm font-semibold tracking-tighter">
+              🎓 Education
+            </span>
+            <h2 className="mt-3 text-4xl font-semibold tracking-tight xl:text-6xl">
+              Academic Background.
+            </h2>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              className="mt-14 rounded-xl bg-white/5 p-8 shadow-md backdrop-blur"
+            >
+              <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+                <div>
+                  <h3 className="text-2xl font-semibold text-foreground">Lokmanya Tilak College of Engineering (LTCOE)</h3>
+                  <p className="text-lg text-primary">Bachelor of Engineering in Computer Engineering</p>
+                  <p className="mt-1 text-sm text-muted-foreground">Mumbai University</p>
+                </div>
+                <div className="text-right">
+                  <span className="text-sm text-muted-foreground">Jun 2018 – May 2022</span>
+                  <p className="clash-grotesk text-gradient mt-1 text-2xl font-semibold">CGPA: 8.5 / 10</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </section>
 
 
 

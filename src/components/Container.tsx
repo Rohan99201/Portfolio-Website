@@ -40,8 +40,10 @@ const navLinks = [
   { href: "#Home", text: "Home" },
   { href: "#about", text: "About" },
   { href: "#Projects", text: "Projects" },
-  { href: "#skills", text: "skills" },
-  { href: "#experience", text: "Work Experience" }
+  { href: "#skills", text: "Skills" },
+  { href: "#experience", text: "Experience" },
+  { href: "#certifications", text: "Certifications" },
+  { href: "#education", text: "Education" },
 ];
 
 function handleClick(e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) {
